@@ -2,7 +2,7 @@
 
 ## Deutsch
 
-**Stand: 1. November 2026**
+**Stand: 26. Dezember 2026**
 
 ### Verantwortlicher
 
@@ -36,6 +36,10 @@ Folgende Funktionen erzeugen nur auf deine ausdrückliche Aktion eine Datei oder
 - Eine Vorlage importieren: aus einer Datei, durch Einfügen eines Codes oder durch Scannen eines QR-Codes. Importierte Daten werden vor dem Anlegen geprüft.
 
 Ab dem Teilen-Menü entscheidet das Ziel (z. B. Messenger, E-Mail oder Cloud-Speicher), wie die Daten verarbeitet werden. Dafür gelten die Datenschutzbestimmungen dieser Anbieter; was danach mit einer Datei geschieht, liegt bei dir.
+
+### Dateien, Fotos und Links an Einträgen
+
+An einen Eintrag einer Reise kannst du Dateien oder Fotos (zum Beispiel ein E-Ticket) und einen Web-Link hängen. Du wählst die Datei selbst über die Android-Dateiauswahl; die App speichert eine Kopie ausschließlich lokal auf dem Gerät. Die Dateien werden nicht ausgewertet. Sie sind in der Sicherung enthalten und verlassen das Gerät nur, wenn du sie teilst oder die Sicherung weitergibst. Ein Link öffnet sich erst, wenn du ihn antippst, in deinem Browser; dann gelten die Datenschutzbestimmungen der aufgerufenen Seite.
 
 ### QR-Code-Scanner
 
@@ -95,7 +99,7 @@ Diese Erklärung wird angepasst, wenn die App neue Funktionen bekommt, bei denen
 
 ## English
 
-**Last updated: November 1, 2026**
+**Last updated: December 26, 2026**
 
 ### Controller
 
@@ -129,6 +133,10 @@ The following functions create a file or text that you can pass on to another ap
 - Importing a template: from a file, by pasting a code or by scanning a QR code. Imported data is checked before anything is created.
 
 From the share menu on, the target (for example a messenger, email or a cloud drive) decides how the data is processed; the privacy terms of that provider apply, and what happens to a file afterwards is up to you.
+
+### Files, photos and links on entries
+
+You can attach files or photos (for example an e-ticket) and a web link to a line of a trip. You pick the file yourself with Android’s file picker; the app stores a copy only on the device. The files are not analysed. They are part of the backup and leave the device only when you share them or pass on the backup. A link opens in your browser only when you tap it; the privacy terms of that website then apply.
 
 ### QR code scanner
 
